@@ -2,11 +2,24 @@ Welcome to the EC463miniProject wiki!
 Below is the report of the project as of Sep 20, 2018
 
 	The initial objective of this project is to develop a vehicle detection and counting algorithm, using the concepts of computer vision and machine learning, and implement it using a Raspberry Pi Zero W. The focus area of this project is embedded systems, with an emphasis on the processing of data inputs by an embedded computer using preloaded programs and algorithms to generate an output file demonstrating the results of the process. Our group, however, did not have the background knowledge and skills needed to complete the project within the given time frame. Nonetheless, we learned a lot of things about computer networking along the way.
+
 	Throughout the two weeks, we managed to explore the Pi and its features, especially those that enable it to function as an IoT device. In addition, we learned about network protocols and firewall, along with some other security measures of commercial laptop computers. One security feature we discovered, particularly in Windows computers, is the blocking of third party applications from accessing opening TCP port 5353, which is a common port to be used by remote attackers to listen in using Trojans. This port, however, is the port that the application Bonjour opens to scan for devices within a network, which also provides Windows users with easy access to a Raspberry Pi for headless setup.
+
+
+***
+
 	In addition, we have also learned the basics of SSH and managed to perform headless setup of SSH on the Raspberry Pi by modifying the permissions in the Pi’s networking files. We managed to fetch the serial number of the Raspberry Pi by using terminal on our Windows computers and were able to configure the settings of the Raspberry Pi by communicating with it via an SSH client.
+
+
 	However, we were not able to complete the assignment as we did not have enough time to develop the vehicle detecting and counting program. Our planned approach was to curate algorithms from open source files found online to develop this program. However, since we did not have enough time to develop our own program due to early problems in setting up our Raspberry Pi, we decided to make use of a program that has been developed and tested. Given our limited software background, we would have needed more time than the two weeks allotted for the project to develop the program ourselves from the ground up.
+
+
 	One issue we noticed from the program we decided to use is that it relies on OpenCV to process the images, to which we responded by attempting to load OpenCV on the Pi ourselves. However, we ran into problems due to corrupt files when downloading the software. As a result of that, we were never able to perform a test run of the code on the Raspberry Pi.
+
+
 	The code we found uses a method called blob detection, which is an extrapolation of background subtraction in which moving objects are identified and registered as a vehicle. The method of blob detection in this case is used to track the moving vehicles, in addition to identifying and counting them. The code itself relies heavily on OpenCV functions, therefore allowing it to track and count cars in addition to tracking them while only using a relatively little number of lines. Had we a stronger software background, we would have liked to explore alternate methods to perform such functions.
+
+
 	All in all, we have realized throughout the process that embedded systems and software skills are highly critical for the current day and age and will be working to improve our proficiency in these specific aspects. This mini-project serves as a wake-up call for us to start learning some of the skills necessary to survive given the direction of the industry, and we believe that we will be able to pick up proficiency in such fields throughout senior design project.
 
 
